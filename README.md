@@ -98,3 +98,29 @@ Instead of following a static codelab, this repository ships with an **interacti
 ```bash
 python3 tests/validate_project.py
 ```
+
+---
+
+## Project Screenshots
+
+Live verification screenshots from the `vipassan` Google Cloud project implementation:
+
+1. **Data Profiling & AutoDQ Quality Scans**
+   ![Data Profiling and AutoDQ Scan Results](docs/images/ss_01_profile_and_dq.png)
+   *Knowledge Catalog Data Profiling (`customers`, `orders`) and AutoDQ Quality Rules (`orders`) passing in `us-central1`.*
+
+2. **AuraRetail Business Glossary**
+   ![AuraRetail Business Glossary](docs/images/ss_02_business_glossary.png)
+   *Programmatically created Business Glossary (`auraretail-business-glossary`) with 2 categories and 4 canonical business terms.*
+
+3. **Bounded Context Set (`auraretail-churn-context`)**
+   ![Knowledge Studio Context Set Entries](docs/images/ss_04_context_set_graph.png)
+   *Published OKF v0.2 Context Set (`auraretail-churn-context` in `us`) displaying all 9 curated BigQuery asset, concept, and policy entries.*
+
+4. **Programmatic Grounding: `LookupContext` API & Remote MCP Discovery**
+   ![LookupContext YAML and Remote MCP Discovery](docs/images/ss_05_lookup_context_and_mcp.png)
+   *Single-call `LookupContext` YAML payload for `auraretail_ds` alongside Knowledge Catalog Remote MCP tool discovery (`search_entries`, `lookup_context`, `lookup_entry`).*
+
+5. **Before vs. After 5:00 PM Executive Query Proof**
+   ![Before vs After 5PM Query Output](docs/images/ss_06_before_after_notebook.png)
+   *Notebook comparison quantifying the semantic gap: ungrounded guess (`1,473` customers, `3,545` orders, `$605,831.91`) vs. Knowledge Catalog-grounded `FIN-POL-2026-04` (`35` customers, `58` orders, `$17,653.70`).*
