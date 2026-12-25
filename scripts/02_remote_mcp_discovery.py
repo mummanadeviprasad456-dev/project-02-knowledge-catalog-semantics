@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Connects directly to Google Cloud's hosted Knowledge Catalog Remote MCP Server
-(`https://dataplex.googleapis.com/mcp`) using the stateless MCP `2026-07-28`
+(`https://dataplex.googleapis.com/mcp`) using the stateless MCP `2025-06-18`
 Streamable HTTP specification to inspect available catalog discovery tools.
 
 Verified against: https://docs.cloud.google.com/knowledge-catalog/docs/use-remote-mcp
@@ -14,14 +14,14 @@ from urllib import error
 from urllib import request
 
 MCP_ENDPOINT = "https://dataplex.googleapis.com/mcp"
-MCP_PROTOCOL_VERSION = "2026-07-28"
+MCP_PROTOCOL_VERSION = "2025-06-18"
 
 
 def list_remote_mcp_tools() -> list[dict]:
     """Invokes `tools/list` on the Knowledge Catalog Remote MCP server."""
     headers = {
         "Content-Type": "application/json",
-        "Accept": "application/json",
+        "Accept": "application/json, text/event-stream",
         "MCP-Protocol-Version": MCP_PROTOCOL_VERSION,
         "Mcp-Method": "tools/list",
     }

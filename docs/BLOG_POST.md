@@ -58,7 +58,7 @@ Pushing with `@google-cloud/kcmd` published **9 changes (8 created, 1 updated, 0
 
 In a single call to `projects.locations.lookupContext` (`format=yaml`, `context_budget=6000`), `scripts/01_lookup_context_demo.py` and Notebook Cell 4 retrieved **2,964 characters** of grounded YAML combining schema, storage metadata, and related resources for `vipassan.auraretail_ds`.
 
-> **Disclosure — Remote MCP Discovery Status:** Querying the hosted endpoint `https://dataplex.googleapis.com/mcp` (`scripts/02_remote_mcp_discovery.py` and Notebook Cell 5) returned **`HTTP 400: {"error":{"code":-32600,"message":"Unsupported protocol version"}}`**. Both the script and notebook cleanly fell back to the documented 3-tool Knowledge Catalog MCP specification (`search_entries`, `lookup_context`, `lookup_entry`).
+> **Remote MCP Discovery — Verified:** The hosted endpoint `https://dataplex.googleapis.com/mcp` was successfully queried using MCP protocol version `2025-06-18` and the `Accept: application/json, text/event-stream` header. The live `tools/list` response returned **HTTP 200 and 13 remote tools**. The discovery script and notebook were updated to use this verified protocol configuration.
 
 ![LookupContext YAML and Remote MCP Discovery](images/ss_05_lookup_context_and_mcp.png)
 

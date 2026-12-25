@@ -19,7 +19,7 @@ This repository delivers a **complete, reproducible implementation** showing how
 4. **Bounded Context Sets (Dual Interoperable Workflow):**
    - **Knowledge Studio Cloud Enrichment Task** (Preview) with Cloud Storage Knowledge Signals + human-in-the-loop Change Request review *(plus an optional official `.jsonl` **Evaluation Set** benchmark template at `eval/enrichment_eval_set.template.jsonl`)*.
    - **Metadata-as-Code with Open Knowledge Format (OKF v0.2)** (`okf_bundle/`) ready to sync via **Data Agent Kit (`curate-context`)** and **`@google-cloud/kcmd`**.
-5. **Programmatic Agent Grounding:** Demonstrates both the **`LookupContext` API** (`format=yaml`) and Google Cloud's stateless **Remote MCP Server** (`https://dataplex.googleapis.com/mcp`, MCP `2026-07-28`), quantifying the exact **Before vs. After** accuracy gain on Part 1's 5:00 PM query!
+5. **Programmatic Agent Grounding:** Demonstrates both the **`LookupContext` API** (`format=yaml`) and Google Cloud's stateless **Remote MCP Server** (`https://dataplex.googleapis.com/mcp`, MCP `2025-06-18`), quantifying the exact **Before vs. After** accuracy gain on Part 1's 5:00 PM query!
 
 ![Progressive-Disclosure Context Set Hierarchy](docs/images/context_set_hierarchy.jpg)
 
@@ -119,7 +119,7 @@ Live verification screenshots from the `vipassan` Google Cloud project implement
 
 4. **Programmatic Grounding: `LookupContext` API & Remote MCP Discovery**
    ![LookupContext YAML and Remote MCP Discovery](docs/images/ss_05_lookup_context_and_mcp.png)
-   *Single-call `LookupContext` YAML payload for `auraretail_ds` alongside Knowledge Catalog Remote MCP tool discovery (`search_entries`, `lookup_context`, `lookup_entry`).*
+   *Single-call `LookupContext` YAML payload for `auraretail_ds` alongside Live Knowledge Catalog Remote MCP discovery returning 13 tools, including `search_entries`, `lookup_context`, and `lookup_entry`.*
 
 5. **Before vs. After 5:00 PM Executive Query Proof**
    ![Before vs After 5PM Query Output](docs/images/ss_06_before_after_notebook.png)
